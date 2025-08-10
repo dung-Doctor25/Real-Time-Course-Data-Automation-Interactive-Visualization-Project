@@ -1,0 +1,55 @@
+[
+    {
+        "id": "Course_4",
+        "title": "Data Science Specialization",
+        "description": "Launch Your Career in Data Science. A ten-course introduction to data science, developed and taught by leading professors.",
+        "quantity_member": 497733,
+        "info_sections": [
+            [
+                "10 course series",
+                "Get in-depth knowledge of a subject"
+            ],
+            [
+                "4.5",
+                "(38,791 reviews)"
+            ],
+            [
+                "Beginner level",
+                "Recommended experience"
+            ],
+            [
+                "7 months",
+                "at 10 hours a week"
+            ],
+            [
+                "Flexible schedule",
+                "Learn at your own pace"
+            ]
+        ],
+        "rate": "4.5",
+        "number_rating": 38791,
+        "level": "Beginner level",
+        "what_you_will_learn": [
+            "Use R to clean, analyze, and visualize data.",
+            "Navigate the entire data science pipeline from data acquisition to publication. ",
+            "Use GitHub to manage data science projects.",
+            "Perform regression analysis, least squares and inference using regression models."
+        ],
+        "skills": [
+            "Data Analysis",
+            "Statistical Programming",
+            "Computer Programming",
+            "Problem Solving",
+            "General Statistics",
+            "Probability & Statistics",
+            "Computer Programming Tools",
+            "Critical Thinking",
+            "Programming Principles",
+            "Data Management",
+            "Data Structures",
+            "Algorithms",
+            "View less skills"
+        ],
+        "link": "https://www.coursera.org/specializations/jhu-data-science"
+    }
+]

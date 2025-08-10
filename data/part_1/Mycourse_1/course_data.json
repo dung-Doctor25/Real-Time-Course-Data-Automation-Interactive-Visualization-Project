@@ -1,0 +1,42 @@
+[
+    {
+        "id": "Course_1",
+        "title": "Python for Data Science, AI & Development",
+        "description": "This course is part of multiple programs.\nLearn more",
+        "quantity_member": 1142751,
+        "info_sections": [
+            [
+                "5 modules",
+                "Gain insight into a topic and learn the fundamentals."
+            ],
+            [
+                "4.6",
+                "(40,541 reviews)"
+            ],
+            [
+                "Beginner level",
+                "Recommended experience"
+            ],
+            [
+                "Flexible schedule",
+                "Approx. 25 hours",
+                "Learn at your own pace"
+            ],
+            [
+                "95%",
+                "Most learners liked this course"
+            ]
+        ],
+        "rate": "4.6",
+        "number_rating": 40541,
+        "level": "Beginner level",
+        "what_you_will_learn": [
+            "Learn Python - the most popular programming language and for Data Science and Software Development.",
+            "Apply Python programming logic Variables, Data Structures, Branching, Loops, Functions, Objects & Classes.",
+            "Demonstrate proficiency in using Python libraries such as Pandas & Numpy, and developing code using Jupyter Notebooks.",
+            "Access and web scrape data using APIs and Python libraries like Beautiful Soup. "
+        ],
+        "skills": [],
+        "link": "https://www.coursera.org/learn/python-for-applied-data-science-ai"
+    }
+]

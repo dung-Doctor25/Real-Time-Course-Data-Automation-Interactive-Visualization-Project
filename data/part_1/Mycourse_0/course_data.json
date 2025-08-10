@@ -1,0 +1,46 @@
+[
+    {
+        "id": "Course_0",
+        "title": "IBM Data Science Professional Certificate",
+        "description": "Prepare for a career as a data scientist. Build job-ready skills – and must-have AI skills – for an in-demand career. Earn a credential from IBM. No prior experience required.",
+        "quantity_member": 712221,
+        "info_sections": [
+            [
+                "12 course series",
+                "Earn a career credential that demonstrates your expertise"
+            ],
+            [
+                "4.6",
+                "(78,753 reviews)"
+            ],
+            [
+                "Beginner level",
+                "No prior experience required"
+            ],
+            [
+                "Flexible schedule",
+                "4 months, 10 hours a week",
+                "Learn at your own pace"
+            ],
+            [
+                "Build toward a degree",
+                "Learn more"
+            ]
+        ],
+        "rate": "4.6",
+        "number_rating": 78753,
+        "level": "Beginner level",
+        "what_you_will_learn": [
+            "Master the most up-to-date practical skills and knowledge that data scientists use in their daily roles",
+            "Learn the tools, languages, and libraries used by professional data scientists, including Python and SQL",
+            "Import and clean data sets, analyze and visualize data, and build machine learning models and pipelines",
+            "Apply your new skills to real-world projects and build a portfolio of data projects that showcase your proficiency to employers"
+        ],
+        "skills": [
+            "Python Programming",
+            "Data Analysis",
+            "Machine Learning"
+        ],
+        "link": "https://www.coursera.org/professional-certificates/ibm-data-science"
+    }
+]

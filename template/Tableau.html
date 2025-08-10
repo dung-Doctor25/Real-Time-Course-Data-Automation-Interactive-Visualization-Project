@@ -1,0 +1,51 @@
+{% extends "main.html" %}
+{% load static %}
+{% block title %}Báo Cáo Tableau{% endblock %}
+{% block content %}
+<div class="container mt-4">
+    <h2 class="text-center">Báo Cáo Tableau</h2>
+
+    <!-- Khu vực để hiển thị Tableau -->
+    <div id="tableauViz" style="width: 100%; height: 700px;"></div>
+</div>
+
+<!-- Nhúng Tableau JavaScript API -->
+<script type="text/javascript" src="https://public.tableau.com/javascripts/api/tableau-2.min.js"></script>
+<script type="text/javascript">
+    var viz; // Biến lưu trữ Tableau dashboard
+
+    function initViz() {
+        var containerDiv = document.getElementById("tableauViz");
+        var url = "https://public.tableau.com/views/Chart_tablaeu/Barchart?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"; // Thay bằng link của bạn
+
+        var options = {
+            hideTabs: true,
+            hideToolbar: false,
+            width: "100%",
+            height: "700px"
+        };
+
+        viz = new tableau.Viz(containerDiv, url, options); // Load Tableau vào Django
+    }
+    document.addEventListener("DOMContentLoaded", initViz);
+</script><script type="text/javascript">
+    function autoRefreshTableau() {
+        console.log("Đang khởi tạo Tableau...");
+        fetch("/refresh_tableau/")
+            .then(response => response.json())
+            .then(data => {
+                console.log("Tableau refresh:", data);
+                if (data.status === "success") {
+                    setTimeout(() => {
+                        location.reload(); // Làm mới trang sau 1 phút
+                    }, 60*1000); // 60 giây (1 phút) // Làm mới trang nếu refresh thành công
+                }
+            })
+            .catch(error => console.error("Lỗi khi refresh Tableau:", error));
+    }
+
+    // Gọi API mỗi 1 phút (60.000ms)
+    // setInterval(autoRefreshTableau, 60*1000);
+</script>
+
+{% endblock %}

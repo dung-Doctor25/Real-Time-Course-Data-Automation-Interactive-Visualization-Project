@@ -1,0 +1,52 @@
+[
+    {
+        "id": "Course_2",
+        "title": "DeepLearning.AI Data Engineering Professional Certificate",
+        "description": "Learn the principles of effective data engineering. Build your skills in the high-demand field of data engineering and learn how you can deliver real business value by applying a core set of principles and strategies for developing data systems.",
+        "quantity_member": 17962,
+        "info_sections": [
+            [
+                "4 course series",
+                "Earn a career credential that demonstrates your expertise"
+            ],
+            [
+                "4.8",
+                "(411 reviews)"
+            ],
+            [
+                "Intermediate level",
+                "Recommended experience"
+            ],
+            [
+                "3 months",
+                "at 10 hours a week"
+            ],
+            [
+                "Flexible schedule",
+                "Learn at your own pace"
+            ]
+        ],
+        "rate": "4.8",
+        "number_rating": 411,
+        "level": "Intermediate level",
+        "what_you_will_learn": [
+            "Develop a mental model for the field of data engineering as a whole, including the data engineering lifecycle and its undercurrents.",
+            " Learn a framework for approaching any data engineering project you work on so you can effectively create business value with data.",
+            "Build your skill in the five stages of the data engineering lifecycle; including generating, ingesting, storing, transforming, and serving data.",
+            "Learn the principles of good data architecture and apply them to build data systems on the AWS cloud."
+        ],
+        "skills": [
+            "Data Management",
+            "Data Modeling",
+            "Data Warehousing",
+            "Data Orchestration",
+            "Data transformation",
+            "Data Architecture",
+            "Data Management Platforms",
+            "Data Engineering",
+            "DataOps",
+            "View all skills"
+        ],
+        "link": "https://www.coursera.org/professional-certificates/data-engineering"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "id": "Course_3",
+        "title": "Microsoft Data Visualization Professional Certificate",
+        "description": "Develop Skills in Data Analysis and Visualization. Build job-ready skills for an in-demand career in data visualization in as little as 3 months. No prior experience or degree required to get started.",
+        "quantity_member": 5773,
+        "info_sections": [
+            [
+                "5 course series",
+                "Earn a career credential that demonstrates your expertise"
+            ],
+            [
+                "4.7",
+                "(39 reviews)"
+            ],
+            [
+                "Beginner level",
+                "Recommended experience"
+            ],
+            [
+                "4 months",
+                "at 10 hours a week"
+            ],
+            [
+                "Flexible schedule",
+                "Learn at your own pace"
+            ]
+        ],
+        "rate": "4.7",
+        "number_rating": 39,
+        "level": "Beginner level",
+        "what_you_will_learn": [
+            "Create data visualizations to drive business strategy. ",
+            "Prepare and transform datasets. ",
+            "Build data models with DAX and apply statistical analysis. "
+        ],
+        "skills": [
+            "Data Analysis",
+            "Report and Dashboard Design",
+            "Data Visualization",
+            "Extract Transform Load (ETL)",
+            "Data Analysis Expressions (DAX)",
+            "Power Query",
+            "Microsoft Power BI",
+            "Data Modeling",
+            "View all skills"
+        ],
+        "link": "https://www.coursera.org/professional-certificates/microsoft-data-visualization"
+    }
+]
